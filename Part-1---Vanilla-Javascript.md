@@ -15,5 +15,19 @@ _______
 Complete 'Javascript Road Trip' part 2.
 
 Acceptance Criteria:
-* 
+* Loops
+* Conditionals (if and else)
+* Functions (parameters, naming, returns) <Lecture>
+* Arrays <Lecture>
+
+Project:
+
+Create a text adventure game. Design your game using the user-story -> acceptance criteria -> pseudo code model.
+
+_______
+
+Complete 'Javascript Road Trip' part 3
+
+Acceptance Criteria:
+* Attend Objects Lesson
 * 
