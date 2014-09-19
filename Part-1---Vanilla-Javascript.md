@@ -10,3 +10,10 @@ Acceptance Criteria:
 * Understanding variables as named 'boxes'. 
 * Semi colons and basic syntax.
 
+_______
+
+Complete 'Javascript Road Trip' part 2.
+
+Acceptance Criteria:
+* 
+* 
