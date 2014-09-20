@@ -1,5 +1,7 @@
 This page will keep track of all Lectures, as well as notes for each lecture, and potentially a video recording of the lectures in the future.
 
+## Core Material
+
 * Loops and Arrays
 * Event Driven Programming
 * Functions
