@@ -15,7 +15,9 @@ This page will keep track of all Lectures, as well as notes for each lecture, an
 ## Thinking Critically about the future
 
 * Folding at home, huge returns on technology
-* 
+* Watch 'Humans need not apply' and have a discussion (automation)
+* Tor, NSA, encryption, privacy
+* Wearables
 
 ## Software Engineering Theory
 
@@ -23,3 +25,5 @@ This page will keep track of all Lectures, as well as notes for each lecture, an
 * Being technologically agnostic (Developer Efficiency)
 
 ## Computer Science Theory
+
+* Abstractions, from transistors to code
