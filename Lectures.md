@@ -1,1 +1,18 @@
 This page will keep track of all Lectures, as well as notes for each lecture, and potentially a video recording of the lectures in the future.
+
+* Loops and Arrays
+* Event Driven Programming
+* Functions
+* Objects
+    * Inheritance
+    * Duck typing, what object am I?
+    * Object oriented programming vs. functional programming
+* Introduction to Refactoring
+
+## Thinking Critically about the future
+
+## Software Engineering Theory
+
+## Computer Science Theory
+
+## Developer Theory
