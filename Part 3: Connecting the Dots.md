@@ -26,8 +26,12 @@ However, there are several things we can do to make this less daunting:
    - flow chart
    - being a detective
    - Abstracting problems
-        - Breaking things down into the smallest peices possible
+        - Breaking things down into the smallest pieces possible
 - Using Good debugging practices
     - using the debugger instead of console.log()
     - stepping through your code
     - minimizing the number of variables involved
+
+The best way to get good at all of these aspects of programming is.... practice! At the end of the day, there is no replacement for just sinking time into somethings. This is part of why coding is a such an in demand skill-because it requires a significant investment to learn, and even when you get better at it, it still required you to sink time into it.
+
+So let's get you working on a project with some other coders close to your level! This will give you some much needed practice with git, working in a team and Agile/Scrum.
