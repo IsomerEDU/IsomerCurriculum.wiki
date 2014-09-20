@@ -19,6 +19,7 @@ Acceptance Criteria:
 * Conditionals (if and else)
 * Functions (parameters, naming, returns) <Lecture>
 * Arrays <Lecture>
+* Event Driven Programming <Lecture>
 
 Project:
 
@@ -29,5 +30,16 @@ _______
 Complete 'Javascript Road Trip' part 3
 
 Acceptance Criteria:
-* Attend Objects Lesson
-* 
+* Functional Expressions
+* Closures
+* Hoisting
+* Objects
+    * Inheritance (Prototypal vs. Classical) <Lecture>
+    * Object literal notation vs. Bracket notation
+    * Duck typing, 'What methods do I have access to?'
+    * Object oriented programming vs. functional programming <lecture>
+* Introduction to refactoring <lecture>
+
+Project:
+
+Refactor your game to be developed in an object-oriented way.
