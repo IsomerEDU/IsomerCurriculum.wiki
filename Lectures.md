@@ -10,11 +10,16 @@ This page will keep track of all Lectures, as well as notes for each lecture, an
     * Duck typing, what object am I?
     * Object oriented programming vs. functional programming
 * Introduction to Refactoring
+* Introduction to Nodejs
 
 ## Thinking Critically about the future
 
+* Folding at home, huge returns on technology
+* 
+
 ## Software Engineering Theory
 
-## Computer Science Theory
+* The agile Scrum process
+* Being technologically agnostic (Developer Efficiency)
 
-## Developer Theory
+## Computer Science Theory
