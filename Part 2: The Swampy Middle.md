@@ -25,3 +25,60 @@ ____
 - SQL vs. Nosql
 - ACID
 
+____
+
+- Model View Controller introduction
+- Build a back end crud module
+- Create a program that interacts with sunlight API
+
+____
+
+Authorization
+
+- HTTPS & Encryption & SSL
+- OAuth
+- Passport
+
+____
+
+Hosting with Digital Ocean
+
+- play around with the endpoints you've created
+
+____
+
+HTML & CSS
+
+____
+
+Introduction to Angular JS. Take the Angularjs codeschool course.
+
+Acceptance Criteria:
+
+- What is a SPA vs a traditional website?
+- Modules
+- Controllers
+- Routing
+- Partials (views)
+- services
+- dependency injection
+
+***
+
+Make a simple angularjs app to talk to your restful api. Use a service with all of the endpoints.
+
+Refactor and make the service using the $resource object.
+
+***
+
+Simple CRUD module
+
+***
+
+The MEANjs framework
+
+***
+
+Unit Project:
+
+Building something small with a few crud modules.
