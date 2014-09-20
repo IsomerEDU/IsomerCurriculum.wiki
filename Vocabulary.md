@@ -1,0 +1,1 @@
+**Command line interface:** A program that allows you to navigate folders, copy files, transfer outputs, and run programs using text commands instead of a GUI interface.
