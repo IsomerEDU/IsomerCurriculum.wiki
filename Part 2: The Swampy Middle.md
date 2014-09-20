@@ -10,4 +10,18 @@ The terminal is a program that lets you run programs on the computer using a _co
 
 The terminal is going to let us run our first program.
 
+_____
+- Creating a node program that reads and writes to a file.
+- Create a node program that can crawl directories
+- Create a node program that makes extensive use of require
+____
+
+- Learn about REST
+- Play with sunlight API
+- Write some simple REST endpoints using express
+____
+
+- Learn about Databases
+- SQL vs. Nosql
+- ACID
 
