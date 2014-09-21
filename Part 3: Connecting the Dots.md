@@ -17,6 +17,7 @@ However, there are several things we can do to make this less daunting:
     - DRY, modules code that is shared between all parts of your project
     - Rigorously spotting and fixing code smells
     - Refactoring frequently and early
+    - Recognizing code smells early and often
 - Using Development best practices
     - Continuous integration
     - testing
