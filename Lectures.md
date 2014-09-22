@@ -11,6 +11,7 @@ This page will keep track of all Lectures, as well as notes for each lecture, an
     * Object oriented programming vs. functional programming
 * Introduction to Refactoring
 * Introduction to Nodejs
+* Inlining
 
 ## Thinking Critically about the future
 
