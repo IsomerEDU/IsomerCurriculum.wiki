@@ -39,6 +39,7 @@ Acceptance Criteria:
     * Duck typing, 'What methods do I have access to?'
     * Object oriented programming vs. functional programming <lecture>
 * Introduction to refactoring <lecture>
+* Truthy & Falsey
 
 Project:
 
