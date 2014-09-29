@@ -4,6 +4,6 @@
 
 ### Part 2: The Swampy Middle
 
-###
+### Part 3: Connecting the Dots
 
 ### Contributing to this wiki
