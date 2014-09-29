@@ -15,11 +15,20 @@ _______
 Complete 'Javascript Road Trip' part 2.
 
 Acceptance Criteria:
-* Loops
-* Conditionals (if and else)
-* Functions (parameters, naming, returns) <Lecture>
-* Arrays <Lecture>
-* Event Driven Programming <Lecture>
+* Loops 
+    - while
+    - for
+    - do-while
+* Conditionals 
+    - if
+    - else
+* Functions
+    - parameters
+    - naming
+    - returns [Lecture]
+* Arrays [Lecture]
+* Event Driven Programming [Lecture]
+* Inlining [Lecture]
 
 Project:
 
@@ -48,3 +57,5 @@ Refactor your game to be developed in an object-oriented way.
 _________________
 
 Javascript Koans
+
+- Pointers
