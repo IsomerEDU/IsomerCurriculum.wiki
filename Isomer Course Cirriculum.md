@@ -1,4 +1,4 @@
-## Course Outline
+### Quickstart Package
 
 ### Part 1: Vanilla Javascript
 
