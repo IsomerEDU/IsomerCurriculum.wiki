@@ -43,3 +43,7 @@ Acceptance Criteria:
 Project:
 
 Refactor your game to be developed in an object-oriented way.
+
+_________________
+
+Javascript Koans
