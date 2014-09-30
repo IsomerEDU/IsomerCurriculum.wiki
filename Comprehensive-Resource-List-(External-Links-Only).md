@@ -3,3 +3,44 @@
 * [Eloquent Javascript (e-book)](http://eloquentjavascript.net/)
 * [Javascript Didacto](http://javascript.didacto.net/)
 * [Required Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
+
+## Javascript Blogs
+[DailyJS](http://dailyjs.com/)
+
+The name says it best. It's a combination of news and tutorials focusing both on front-end and server-side JavaScript code. It has a regular roundup of jQuery plugins as well.
+
+[Nicholas Zakas](http://www.nczonline.net/blog/)
+
+I think by now it's obvious that I'm a fan of Nicholas. His blog is as great a resource as his books and tackles advanced JavaScript concepts that should be on every developer's mind.
+
+[David Walsh](http://davidwalsh.name/)
+
+I remember when he first hit the scene; a brash, in your face type of dude learning the ropes and building a name. Since then David has worked hard to become a great developer contributing to the MooTools and Dojo frameworks and now working at Mozilla. He produces great articles that are immediately usable.
+
+[Badass Javascript](http://badassjs.com/)
+
+Another great news and tutorial site. Reminds me a lot of how Ajaxian used to be, in that it allows me to discover very cool libraries and new techniques to use.
+
+[Javascript Weekly](http://javascriptweekly.com/)
+
+This is the ONLY email newsletter that I keep in my inbox because every weekly issue is chock full of awesomeness. Seriously, I don't know how Peter Cooper does it but he manages to find so many great articles to read. Just be careful because it's a total productivity killer.
+
+[Addy Osmani](http://addyosmani.com/blog/)
+
+Addy is one of the most talented developers out there and in his blog he demonstrates his breadth of knowledge by covering everything from jQuery promises to AMD. His post on writing modular JavaScript is epic.
+
+[Peter van der Zee](http://qfox.nl/weblog)
+
+He calls me old and says I use a cane but I still respect Peter's incredible knowledge of JavaScript. He's part of the younger generation that will be the future of web development. Get to know this guy.
+
+[Juriy Zaytsev AKA kangax](http://perfectionkills.com/)
+
+When you're ready to learn from the big boys, start by subscribing to Juriy's blog. He eats, drinks, and sleeps ECMAScript.
+
+[2ality](http://www.2ality.com/)
+
+I've never met or spoken with Dr. Axel Rauschmayer but when I found his site I had a "holy crap this dude is sharp" moment. When you read his posts, you'll see why. They're DEEP, like into the bowels of ECMAScript deep. Really awesome stuff.
+
+[Nettuts](http://net.tutsplus.com/)
+
+Yeah, yeah I'm biased but it seriously does have great stuff. You wouldn't be reading this if you didn't agree. :)
