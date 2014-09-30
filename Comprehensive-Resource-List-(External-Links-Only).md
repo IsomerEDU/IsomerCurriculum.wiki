@@ -6,6 +6,9 @@
 
 ## Javascript Blogs
 Sourced from [Required Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
+
+There's so many people sharing great content and it's incredibly hard to filter out which ones to keep up with. As my experience has grown, I've worked to narrow down the blogs I read and I think these have really worked out well:
+
 [DailyJS](http://dailyjs.com/)
 
 The name says it best. It's a combination of news and tutorials focusing both on front-end and server-side JavaScript code. It has a regular roundup of jQuery plugins as well.
