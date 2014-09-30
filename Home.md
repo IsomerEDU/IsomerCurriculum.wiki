@@ -8,5 +8,5 @@ Welcome to the IsomerCore wiki!
  - Sage
 
 # Extra Curriculum
- - Javascript Resources(https://github.com/wesleyfsmith/IsomerCore/wiki/Comprehensive-Resource-List-(External-Links-Only))
+ - [Javascript Resources](https://github.com/wesleyfsmith/IsomerCore/wiki/Comprehensive-Resource-List-(External-Links-Only))
  - 
