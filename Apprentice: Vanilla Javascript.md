@@ -1,6 +1,8 @@
 The first step to becoming an SE is learning a programming language really well.
 
 Much of this work should have already been done during your 'recruit' phase. However, now that you are an apprentice, we need to pass you off for everything that you've learned.
+
+Anything with a bullet next to it is an item that must be passed off with an instructor.
 ________
 
 Start with Code School.
