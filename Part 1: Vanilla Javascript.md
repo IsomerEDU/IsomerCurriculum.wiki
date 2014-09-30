@@ -46,6 +46,7 @@ Acceptance Criteria:
     * Inheritance (Prototypal vs. Classical) <Lecture>
     * Object literal notation vs. Bracket notation
     * Duck typing, 'What methods do I have access to?'
+    * Typeof
     * Object oriented programming vs. functional programming <lecture>
 * Introduction to refactoring <lecture>
 * Truthy & Falsey
