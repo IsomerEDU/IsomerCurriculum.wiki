@@ -60,3 +60,9 @@ _________________
 Javascript Koans
 
 - Pointers
+
+_________________
+## Additional Resources
+* [Codecademy Javascript Track](http://www.codecademy.com/en/tracks/javascript)
+* [Eloquent Javascript (e-book)](http://eloquentjavascript.net/)
+* [Javascript Didacto](http://javascript.didacto.net/)
