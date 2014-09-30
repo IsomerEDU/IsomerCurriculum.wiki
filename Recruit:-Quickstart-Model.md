@@ -1,0 +1,1 @@
+## Not all recruits will have the same level of experience coming in. However, there are certain things 
