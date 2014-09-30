@@ -51,6 +51,8 @@ Acceptance Criteria:
     * Duck typing, 'What methods do I have access to?'
     * Typeof
     * Object oriented programming vs. functional programming <lecture>
+    * Constructors
+    * 'this' keyword
 * Introduction to refactoring <lecture>
 * Truthy & Falsey
 
