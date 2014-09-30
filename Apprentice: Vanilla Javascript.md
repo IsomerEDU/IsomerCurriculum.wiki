@@ -1,8 +1,9 @@
 The first step to becoming an SE is learning a programming language really well.
 
-Start with Code School.
+Much of this work should have already been done during your 'recruit' phase. However, now that you are an apprentice, we need to pass you off for everything that you've learned.
 ________
 
+Start with Code School.
 Really, take 'Javascript Road Trip' part 1. This is a great introduction to programming and javascript.
 
 Acceptance Criteria:
