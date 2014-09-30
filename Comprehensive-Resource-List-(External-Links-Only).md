@@ -5,6 +5,7 @@
 * [Required Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
 
 ## Javascript Blogs
+### Sourced from [Required Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
 [DailyJS](http://dailyjs.com/)
 
 The name says it best. It's a combination of news and tutorials focusing both on front-end and server-side JavaScript code. It has a regular roundup of jQuery plugins as well.
