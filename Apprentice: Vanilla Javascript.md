@@ -58,9 +58,9 @@ Refactor your game to be developed in an object-oriented way.
 
 _________________
 
-Javascript Koans
+The final requirement for an Apprentice is to pass off 
 
-- Pointers
+* [Javascript Koans](https://github.com/mrdavidlaing/javascript-koans)
 
 _________________
 ## Additional Resources
