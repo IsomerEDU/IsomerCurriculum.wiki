@@ -12,6 +12,10 @@ Acceptance Criteria:
 
 * Understanding variables as named 'boxes'. 
 * Semi colons and basic syntax.
+* Variables Types
+    * String
+    * Boolean
+    * Number
 
 _______
 
@@ -25,7 +29,7 @@ Acceptance Criteria:
 * Conditionals 
     - if
     - else
-* Functions
+* Functions [Lecture]
     - parameters
     - naming
     - returns [Lecture]
@@ -46,14 +50,14 @@ Acceptance Criteria:
 * Closures
 * Hoisting
 * Objects
-    * Inheritance (Prototypal vs. Classical) <Lecture>
+    * Inheritance (Prototypal vs. Classical) [Lecture]
     * Object literal notation vs. Bracket notation
     * Duck typing, 'What methods do I have access to?'
     * Typeof
-    * Object oriented programming vs. functional programming <lecture>
+    * Object oriented programming vs. functional programming [lecture]
     * Constructors
     * 'this' keyword
-* Introduction to refactoring <lecture>
+* Introduction to refactoring [lecture]
 * Truthy & Falsey
 
 Project:
