@@ -2,6 +2,8 @@
 
 This is a collection of pre-crouse work material for the Isomer bootcamp. More of this material that you complete, the more prepared for the course you will be.
 
+Do the courses first, as those are the most important. Videos and readings are a lesser priority.
+
 We also expect you to get stuck! Make sure to ping us on slack with questions. Road trip part 3 is especially hard.
 
 ### Take these online courses
