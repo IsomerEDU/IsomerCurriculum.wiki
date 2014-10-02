@@ -16,6 +16,10 @@ Acceptance Criteria:
     * String
     * Boolean
     * Number
+    * Weird Types
+         * NaN
+         * null
+         * undefined
 
 _______
 
