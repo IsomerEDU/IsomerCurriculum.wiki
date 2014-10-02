@@ -19,6 +19,7 @@ This page will keep track of all Lectures, as well as notes for each lecture, an
 * Watch 'Humans need not apply' and have a discussion (automation)
 * Tor, NSA, encryption, privacy
 * Wearables
+* Cody Wilson, Dark Wallet and the liberator gun
 
 ## Software Engineering Theory
 
