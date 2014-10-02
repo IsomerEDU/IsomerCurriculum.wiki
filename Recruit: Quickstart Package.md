@@ -16,4 +16,6 @@ We also expect you to get stuck! Make sure to ping us on slack with questions. R
 
 
 
-### And some readings...
+### And some readings
+
+* Learning how to code in 10 years
