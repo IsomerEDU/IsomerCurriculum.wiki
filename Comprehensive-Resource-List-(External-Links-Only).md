@@ -6,6 +6,7 @@
 
 ## Case Studies
 * [The Most Expensive Software Bug Ever](http://en.wikipedia.org/wiki/Cluster_(spacecraft))
+
 ## Javascript Blogs
 Sourced from [Required Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
 
