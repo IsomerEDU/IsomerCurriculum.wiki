@@ -33,7 +33,7 @@ Acceptance Criteria:
 * Conditionals 
     - if
     - else
-* Functions [Lecture]
+* Functions [In-class Lecture]
     - parameters
     - naming
     - returns [Lecture]
