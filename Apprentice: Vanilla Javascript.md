@@ -1,4 +1,4 @@
-The first step to becoming an SE is learning a programming language really well.
+The first step to becoming a software engineer is learning a programming language really well.
 
 Much of this work should have already been done during your 'recruit' phase. However, now that you are an apprentice, we need to pass you off for everything that you've learned.
 
@@ -11,7 +11,7 @@ Really, take 'Javascript Road Trip' part 1. This is a great introduction to prog
 Acceptance Criteria:
 
 * Understanding variables as named 'boxes'. 
-* Semi colons and basic syntax.
+* Semicolons and basic syntax.
 * Variables Types
     * String
     * Boolean
@@ -76,7 +76,7 @@ The final requirement for an Apprentice is to pass off
 
 _________________
 ## Additional Resources
-* [Codecademy Javascript Track](http://www.codecademy.com/en/tracks/javascript)
-* [Eloquent Javascript (e-book)](http://eloquentjavascript.net/)
-* [Javascript Didacto](http://javascript.didacto.net/)
-* [Excellent Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
+* [Codecademy Javascript Track] (http://www.codecademy.com/en/tracks/javascript)
+* [Eloquent Javascript (e-book)] (http://eloquentjavascript.net/)
+* [Javascript Didacto] (http://javascript.didacto.net/)
+* [Excellent Javascript Reading] (http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
