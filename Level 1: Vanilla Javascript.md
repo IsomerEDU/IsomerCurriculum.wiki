@@ -41,10 +41,7 @@ Acceptance Criteria:
 * Arrays [Lecture]
 * Event Driven Programming [Lecture]
 * Inlining [Lecture]
-
-Project:
-
-Create a text adventure game. Design your game using the user-story -> acceptance criteria -> pseudo code model.
+* [Project](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-Pt-1): Create a text adventure game. Design your game using the user-story -> acceptance criteria -> pseudo code model. 
 
 _______
 
@@ -64,10 +61,7 @@ Acceptance Criteria:
     * 'this' keyword
 * Introduction to refactoring [lecture]
 * Truthy & Falsey
-
-Project:
-
-Refactor your game to be developed in an object-oriented way.
+* Project: Refactor your game to be developed in an object-oriented way.
 
 _________________
 
