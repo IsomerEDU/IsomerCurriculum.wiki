@@ -33,6 +33,7 @@ Acceptance Criteria:
 * Conditionals 
     - if
     - else
+* Complete the boolean algebra practice problems.
 * Functions [In-class Lecture]
     - parameters
     - naming
