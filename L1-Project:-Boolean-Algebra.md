@@ -266,3 +266,5 @@ var result = (a && b) || (c && d && e) ? 'first string' : 'second string';
 ```
 
 Congrats! I know that was tedious, but you should now be feeling very comfortable with deciphering exactly what conditional statements are doing.
+
+Pass these problems off with an instructor when you are done. Ask for help if you are feeling stuck.
