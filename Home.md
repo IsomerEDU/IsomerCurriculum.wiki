@@ -1,4 +1,4 @@
-Welcome to the IsomerCore wiki!
+Welcome to Isomer.
 
 # Core Curriculum
  - Recruit: Quickstart Package
