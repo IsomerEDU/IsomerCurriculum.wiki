@@ -61,11 +61,11 @@ Acceptance Criteria:
     * 'this' keyword
 * Introduction to refactoring [lecture]
 * Truthy & Falsey
-* Project: Refactor your game to be developed in an object-oriented way.
+* [Project](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-With-Objects-Pt-2): Refactor your game to be developed in an object-oriented way.
 
 _________________
 
-The final requirement for an Apprentice is to pass off 
+The final requirement for an L1 is to pass off 
 
 * [Javascript Koans](https://github.com/mrdavidlaing/javascript-koans)
 
