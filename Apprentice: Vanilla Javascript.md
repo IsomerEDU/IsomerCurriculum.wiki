@@ -10,7 +10,7 @@ Really, take 'Javascript Road Trip' part 1. This is a great introduction to prog
 
 Acceptance Criteria:
 
-* Understanding variables as named 'boxes'. 
+* Understanding variables.
 * Semicolons and basic syntax.
 * Variables Types
     * String
