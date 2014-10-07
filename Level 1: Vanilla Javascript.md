@@ -33,7 +33,7 @@ Acceptance Criteria:
 * Conditionals 
     - if
     - else
-* Complete the boolean algebra practice problems.
+* Complete the [boolean algebra practice problems](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Boolean-Algebra).
 * Functions [In-class Lecture]
     - parameters
     - naming
