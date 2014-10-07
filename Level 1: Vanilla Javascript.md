@@ -16,7 +16,7 @@ Acceptance Criteria:
     * String
     * Boolean
     * Number
-    * Weird Types
+    * Read [Javascript Pitfalls](http://www.mapbender.org/JavaScript_pitfalls:_null,_false,_undefined,_NaN)
          * NaN
          * null
          * undefined
