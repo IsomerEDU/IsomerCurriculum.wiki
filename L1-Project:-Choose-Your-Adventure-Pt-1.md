@@ -2,12 +2,7 @@ We are going to make a quick adventure game. The requirements for this project a
 
 If you aren't familiar with a choose your adventure game, play [this game](http://chooseyourstory.com/story/viewer/default.aspx?StoryId=7078) for a few minutes.
 
-Your program should meet the following criteria:
-
-* 3 re-usable functions.
-* 1 function featuring looping behavior (such as a combat dialogue, or a game show)
-* 10 different possible paths.
-* Code should be clean, well commented, and intuitive to understand
+***
 
 Before you jump into building your program, use the following process to create your game.
 
@@ -29,3 +24,12 @@ Finally, before you write any real code, build your app with some **Psuedo Code*
 **Psuedo Code** can be easy to write so that you can get a high level overview of how your project will behave before you spend serious time getting your program to work. Having an instructor look over your **Psuedo Code** is a smart decision before you start coding.
 
 Once your game is complete, have an instructor pass that off as well.
+
+***
+
+Your program should meet the following criteria:
+
+* 3 re-usable functions.
+* 1 function featuring looping behavior (such as a combat dialogue, or a game show)
+* 10 different possible paths.
+* Code should be clean, well commented, and intuitive to understand
