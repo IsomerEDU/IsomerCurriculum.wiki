@@ -167,7 +167,7 @@ var myObject = null;
 //this is an easy way to only invoke a method call on an object
 //if the object is defined. In this case it is null, so the if block
 //will not be executed
-if (myVar) {
+if (myObject) {
     myObject.someMethodCall();
 }
 ```
@@ -185,7 +185,7 @@ The following values are always truthy
 
 * true
 * 3.14 (any number not 0)
-* [] (any array)
+* \[] (any array)
 * {} (any object)
 * 'my string!' (any non-empty string)
 
