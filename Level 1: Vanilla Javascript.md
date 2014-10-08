@@ -12,6 +12,7 @@ Acceptance Criteria:
 
 * Understanding variables.
 * Semicolons and basic syntax.
+    * whitespace
 * Variables Types
     * String
     * Boolean
