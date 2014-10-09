@@ -1,6 +1,6 @@
 The first step to becoming a software engineer is learning a programming language really well.
 
-Much of this work should have already been done during your 'recruit' phase. However, now that you are an apprentice, we need to pass you off for everything that you've learned.
+Much of this work should have already been done during your 'recruit' phase. However, now that you are an L1, we need to pass you off for everything that you've learned.
 
 Anything with a bullet next to it is an item that must be passed off with an instructor.
 ________
@@ -67,6 +67,10 @@ Acceptance Criteria:
     * watches
     * Step into vs. step over
 * [Project](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-With-Objects-Pt-2): Refactor your game to be developed in an object-oriented way.
+
+_________________
+
+We need a set of refactoring exercises here....
 
 _________________
 
