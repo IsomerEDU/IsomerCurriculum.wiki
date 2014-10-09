@@ -62,6 +62,7 @@ Acceptance Criteria:
     * 'this' keyword
 * Introduction to refactoring [lecture]
 * Truthy & Falsey
+* Using the debugger in webstorm
 * [Project](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-With-Objects-Pt-2): Refactor your game to be developed in an object-oriented way.
 
 _________________
