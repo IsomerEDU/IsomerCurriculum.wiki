@@ -63,6 +63,9 @@ Acceptance Criteria:
 * Introduction to refactoring [lecture]
 * Truthy & Falsey
 * Using the debugger in webstorm
+    * Break points
+    * watches
+    * Step into vs. step over
 * [Project](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-With-Objects-Pt-2): Refactor your game to be developed in an object-oriented way.
 
 _________________
