@@ -44,7 +44,7 @@ var result = [[false, false, false, false, false],
 [false, false, false, false, false]];
 ```
 
-### Problem 8
+### Problem 7
 
 Write a function that calls the previous function, but uses the .splice() array method to remove the value at index 2 and replaces it with null. The result will look like:
 
@@ -56,6 +56,30 @@ null,
 [false, false, false, false, false],
 [false, false, false, false, false]];
 ```
+
+### Problem 8
+
+Write a function that call the previous function, and console.logs() each of the values in the 2d array.
+
+### Problem 9
+
+Write me a Christmas tree function. The function will take a parameter, and then print out that many lines of stars. For example:
+
+```Javascript
+
+var christmasTree = function() {};
+christmasTree(5);
+
+/** The following is printed out to the console:
+*
+**
+***
+****
+*****
+**/
+```
+
+### Problem 10
 
 ### Problem 7
 
