@@ -57,7 +57,6 @@ null,
 [false, false, false, false, false]];
 ```
 
-```Javascript
 ### Problem 7
 
 Write me a hailstone sequence. A hailstone sequence works as such:
