@@ -20,7 +20,7 @@ console.log(result);
 //result should now be equal to the string 'I am 10 years old'
 ```
 
-**Concatenation: ** the process of combining strings with other strings, or other variables types then converted to strings. For example:
+**Concatenation:** the process of combining strings with other strings, or other variables types then converted to strings. For example:
 
 ```Javascript
 var result = 'I am ' + 10 + ' times angrier than I was yesterday';
