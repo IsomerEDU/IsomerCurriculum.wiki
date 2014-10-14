@@ -33,6 +33,10 @@ Write me a function that calls concat(), but prints the value out 10 times. This
 
 ### Problem 6
 
+Create a function that takes an empty array as a parameter and returns a 5x5 two dimensional array of false values.
+
+### Problem 6
+
 Write me a hailstone sequence. A hailstone sequence works as such:
 
 * If n is even, divide it by 2 to give n' = n/2.
