@@ -35,7 +35,7 @@ Write me a function that calls concat(), but prints the value out 10 times. This
 
 Create a function that takes an empty array as a parameter and returns a 5x5 two dimensional array of false values.
 
-### Problem 6
+### Problem 7
 
 Write me a hailstone sequence. A hailstone sequence works as such:
 
