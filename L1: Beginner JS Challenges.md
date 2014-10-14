@@ -33,7 +33,16 @@ Write me a function that calls concat(), but prints the value out 10 times. This
 
 ### Problem 6
 
-Create a function that takes an empty array as a parameter and returns a 5x5 two dimensional array of false values.
+Create a function that takes an empty array as a parameter and returns a 5x5 two dimensional array of false values. The result will look like:
+
+```Javascript
+var result = [[false, false, false, false, false],
+[false, false, false, false, false],
+[false, false, false, false, false],
+[false, false, false, false, false],
+[false, false, false, false, false],
+[false, false, false, false, false]];
+```
 
 ### Problem 7
 
