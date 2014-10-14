@@ -31,3 +31,5 @@ Write me a hailstone sequence. A hailstone sequence works as such:
 * If n is even, divide it by 2 to give n' = n/2.
 * If n is odd, multiply it by 3 and add 1 to give n' = 3n + 1.
 * If n is 1, our program is finished
+
+Bonus: Why do you think this is called a hailstone sequence?
