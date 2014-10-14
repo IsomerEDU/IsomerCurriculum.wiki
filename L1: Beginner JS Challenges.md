@@ -44,6 +44,20 @@ var result = [[false, false, false, false, false],
 [false, false, false, false, false]];
 ```
 
+### Problem 8
+
+Write a function that calls the previous function, but uses the .splice() array method to remove the value at index 2 and replaces it with null. The result will look like:
+
+```Javascript
+var result = [[false, false, false, false, false],
+[false, false, false, false, false],
+null,
+[false, false, false, false, false],
+[false, false, false, false, false],
+[false, false, false, false, false]];
+```
+
+```Javascript
 ### Problem 7
 
 Write me a hailstone sequence. A hailstone sequence works as such:
