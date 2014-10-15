@@ -7,5 +7,7 @@ Your **User Story** should stay the same, but your **Acceptance Criteria** and *
 * Have at least two objects to interact with during your game
     * one object should take advantage of private variables and getters and setters
     * one object should have at least 1 method attached to it
+    * Use at least 1 case of inheritance
+    * Use the named parameters pattern
 
 This one is getting a little harder.... call an instructor over if you need help.
