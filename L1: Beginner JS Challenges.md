@@ -1,10 +1,10 @@
 ### Problem 1
 
-Write me a while loop that counts up to 10. It should be very similar to your four loop in some ways.
+Write me a while loop that counts up to 10.
 
 ### Problem 2
 
-Write me for loop that uses console.log() to count up to 10. Should be very similar to the previous problem.
+Write me a for loop that uses console.log() to count up to 10. Should be very similar to the previous problem.
 
 ### Problem 3
 
