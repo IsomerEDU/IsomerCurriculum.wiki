@@ -9,8 +9,12 @@ The terminal is a program that lets you run programs on the computer using a _co
 **Command line interface:** A program that allows you to navigate folders, copy files, transfer outputs, and run programs using text commands instead of a GUI interface.
 
 The terminal is going to let us run our first program.
-
 _____
+
+* Null 2 Node Part 1
+
+______
+
 - Creating a node program that reads and writes to a file.
 - Create a node program that can crawl directories
 - Create a node program that makes extensive use of require
