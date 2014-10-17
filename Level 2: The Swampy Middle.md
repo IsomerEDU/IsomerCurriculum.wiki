@@ -32,7 +32,7 @@ ____
 
 - Learn about REST
 - Play with sunlight API
-  * Begin by completing [this course](http://www.codecademy.com/en/tracks/sunlight_javascript) in Codecademy(http://www.codecademy.com).
+  * Begin by completing [this course](http://www.codecademy.com/en/tracks/sunlight_javascript) in [Codecademy](http://www.codecademy.com).
   * And, when you're ready for more, learn about [Sunlight Foundation's API](http://sunlightfoundation.com/api/).
 - Write some simple REST endpoints using express
 ____
