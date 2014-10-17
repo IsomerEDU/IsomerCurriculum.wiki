@@ -81,8 +81,6 @@ christmasTree(5);
 
 ### Problem 10
 
-### Problem 7
-
 Write me a hailstone sequence. A hailstone sequence works as such:
 
 * If n is even, divide it by 2 to give n' = n/2.
@@ -90,3 +88,6 @@ Write me a hailstone sequence. A hailstone sequence works as such:
 * If n is 1, our program is finished
 
 Bonus: Why do you think this is called a hailstone sequence?
+
+### Problem 11
+
