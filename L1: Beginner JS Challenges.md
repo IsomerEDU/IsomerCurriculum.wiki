@@ -91,3 +91,24 @@ Bonus: Why do you think this is called a hailstone sequence?
 
 ### Problem 11
 
+Write a function that takes a function as another parameter and calls it.
+
+### Problem 12
+
+Write a function that returns and array that counts down by 2, starting at 100;
+
+### Problem 13
+
+Write a function that takes 3 parameters, and returns a string with the results concatenated together.
+
+### Problem 14 
+
+Write a function that takes 3 parameters, and return a random parameter.
+
+### Problem 15
+
+Write a function with the following criteria:
+
+* Takes four parameters
+* Multiples the largest parameter by the smallest parameter
+* returns the result
