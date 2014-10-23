@@ -112,3 +112,20 @@ Write a function with the following criteria:
 * Takes four parameters
 * Multiples the largest parameter by the smallest parameter
 * returns the result
+
+### Problem 16
+
+Write a function that returns another function.
+
+### Problem 17 
+
+Write a Christmas tree function like problem 9, but counts down instead of up.
+
+### problem 18
+
+Write a function that takes one parameter and returns true if that parameter is a prime number. It should handle other types such as strings gracefully without crashing.
+
+
+
+
+
