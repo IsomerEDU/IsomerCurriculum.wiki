@@ -132,7 +132,7 @@ In app.js, we mapped a route `/hello` to call an anonymous function and that ano
 Now in app.js, lets import our routes file so that we can use it. At the top of our file, below `var app = express();` add the following line
 
 ```javascript
-var routes = require('./routes');
+var routes = require('./routes.js');
 ```
 
 Then, let's change our hello url mapping to one that will serve up a route in our routes file. Change this
