@@ -22,3 +22,4 @@
 - Require (Node): Node's built in functionality to include another javascript file.
 - Node: A javascript platform, without any sandboxing limitations. Can be run natively, such as through the command line.
 - Design Patterns: High level blueprints on how to structure our code.
+- NPM: Node package manager. Can be used to install libraries into our application, or to install programs built with node.
