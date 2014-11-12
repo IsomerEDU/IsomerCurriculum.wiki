@@ -1,1 +1,24 @@
 **Command line interface:** A program that allows you to navigate folders, copy files, transfer outputs, and run programs using text commands instead of a GUI interface.
+
+- Document (no-sql) database: A NoSQL (often interpreted as Not Only SQL[1][2]) database provides a mechanism for storage and retrieval of data that is modeled in means other than the tabular relations used in relational databases. Motivations for this approach include simplicity of design, horizontal scaling and finer control over availability
+- Table (sql) database: A database with more structure added to it in the form of tables. Uses a sql query language.
+- Queries: The API for the database, a lightweight programming language, that lets you write strings, and grab information from your database.
+- ACID: Atomicity, Consistency, Integrity, Durability. The acronym for describing databases, essentially guarantees a robust way to store information, instead of putting values in a text file.
+- CRUD Module: Create-Read-Update-Delete. The basic pattern for modifying data in our web app.
+- Sand box: The limited functionality our client-side application is allowed to have.
+- API: Application Programming Interface. The publically available 'hooks', 'http calls', 'queries', 'function calls' that allow us to integrate with another program or library.
+- Restful API: Similar in pattern to the CRUD module. Consists of four restful verbs: get, post, put, delete.
+- Stack: A collection of different libraries and other applications that we combine to make our complete app. For example: the mean stack -- MongoDB, Express, Angular, Node.
+- Framework: The same thing as a stack, except with specific organization, standards, and conventions for you code.
+- Conventions: A specific way to organize your code, that's a matter of programmer preference, not enforced by the language.
+- Server: Our application that is always running on the cloud. It is responsible for hosting restful apis, and querying our database.
+- Cross-Domain: Our client can only make api calls back to the host server. Our server can make API calls from another other service.
+- Active-Record pattern: A pattern to provide some additional structure to our restful api.
+    - Get: Retrieve objects
+    - Post: Create new object
+    - Put: Update existing object
+    - Delete: Delete an object
+- ORM: Object-relation-mapping. A software layer to provide object-oriented like access to our database queries.
+- Require (Node): Node's built in functionality to include another javascript file.
+- Node: A javascript platform, without any sandboxing limitations. Can be run natively, such as through the command line.
+- Design Patterns: High level blueprints on how to structure our code.
