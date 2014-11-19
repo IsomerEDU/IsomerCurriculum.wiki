@@ -25,3 +25,4 @@
 - NPM: Node package manager. Can be used to install libraries into our application, or to install programs built with node.
 - Promise:
 - $scope: Anything attached to the $scope object is 
+- Six most important pieces of angular: controllers, services, directives, routes, views, modules
