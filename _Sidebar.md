@@ -1,6 +1,7 @@
 ### Core Curriculum
 - [Vocabulary](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Vocabulary)
- - [Level 1: Vanilla Javascript](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Level-1:-Vanilla-Javascript)
+- [Challenges](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Challenges)
+- [Level 1: Vanilla Javascript](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Level-1:-Vanilla-Javascript)
     - [Boolean Algebra](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Boolean-Algebra)
     - [Project: Text Adventure Game](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-Pt-1)
     - [Project: Text Adventure game with objects](https://github.com/IsomerEDU/IsomerCurriculum/wiki/L1-Project:-Choose-Your-Adventure-With-Objects-Pt-2)
