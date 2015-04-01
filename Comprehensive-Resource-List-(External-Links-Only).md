@@ -4,6 +4,12 @@
 * [Javascript Didacto](http://javascript.didacto.net/)
 * [Required Javascript Reading](http://code.tutsplus.com/tutorials/required-javascript-reading--net-33131)
 
+## Useful Tutorials
+The idea of the following tutorials is simply to provide resources to additional guided practice coding. Please add to this list as you come across tutorials that seem good.
+* [Learning Leaflet and Web Maps](http://maptimesea.github.io/2014/11/05/web-map-intro.html)
+* [Using the US Census API for Geocoding](http://maptimesea.github.io/2015/03/03/gecoding-api.html)
+* [Data Visualization and Mapping: Using the D3 library to create 'Data Driven Documents.' This tutorials extends on the 'Learning Leaflet' tutorial (above).](http://maptimesea.github.io/2015/01/07/d3-mapping.html)
+
 ## Case Studies
 * [The Most Expensive Software Bug Ever](http://en.wikipedia.org/wiki/Cluster_(spacecraft))
 
