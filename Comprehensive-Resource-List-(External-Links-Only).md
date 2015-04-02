@@ -6,6 +6,7 @@
 
 ## Useful Tutorials
 The idea of the following tutorials is simply to provide resources to additional guided practice coding. Please add to this list as you come across tutorials that seem good.
+
 *[MEANJS Tutorials](https://scotch.io/tutorials/setting-up-a-mean-stack-single-page-application)
 *[Create a TV Show Tracker in the MEAN Stack!](http://sahatyalkabov.com/create-a-tv-show-tracker-using-angularjs-nodejs-and-mongodb/)
 * [Learning Leaflet and Web Maps](http://maptimesea.github.io/2014/11/05/web-map-intro.html)
