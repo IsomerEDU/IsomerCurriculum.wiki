@@ -12,7 +12,8 @@ The idea of the following tutorials is simply to provide resources to additional
 * [Learning Leaflet and Web Maps](http://maptimesea.github.io/2014/11/05/web-map-intro.html)
 * [Using the US Census API for Geocoding](http://maptimesea.github.io/2015/03/03/gecoding-api.html)
 * [Data Visualization and Mapping: Using the D3 library to create 'Data Driven Documents.' This tutorials extends on the 'Learning Leaflet' tutorial (above).](http://maptimesea.github.io/2015/01/07/d3-mapping.html)
-*[Master an additional API... here's a database of publicly accessible APIs.](http://www.publicapis.com/)
+* [Master an additional API... here's a database of publicly accessible APIs.](http://www.publicapis.com/)
+* [Is that a bird? A plane?... No, it's a tweet. Specifically, a twitter live streaming search app.](http://thejackalofjavascript.com/twitter-live-search/)
 
 ## Case Studies
 * [The Most Expensive Software Bug Ever](http://en.wikipedia.org/wiki/Cluster_(spacecraft))
