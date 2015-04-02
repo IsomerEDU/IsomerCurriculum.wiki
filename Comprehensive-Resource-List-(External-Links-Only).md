@@ -6,9 +6,12 @@
 
 ## Useful Tutorials
 The idea of the following tutorials is simply to provide resources to additional guided practice coding. Please add to this list as you come across tutorials that seem good.
+*[MEANJS Tutorials](https://scotch.io/tutorials/setting-up-a-mean-stack-single-page-application)
+*[Create a TV Show Tracker in the MEAN Stack!](http://sahatyalkabov.com/create-a-tv-show-tracker-using-angularjs-nodejs-and-mongodb/)
 * [Learning Leaflet and Web Maps](http://maptimesea.github.io/2014/11/05/web-map-intro.html)
 * [Using the US Census API for Geocoding](http://maptimesea.github.io/2015/03/03/gecoding-api.html)
 * [Data Visualization and Mapping: Using the D3 library to create 'Data Driven Documents.' This tutorials extends on the 'Learning Leaflet' tutorial (above).](http://maptimesea.github.io/2015/01/07/d3-mapping.html)
+*[Master an additional API... here's a database of publicly accessible APIs.](http://www.publicapis.com/)
 
 ## Case Studies
 * [The Most Expensive Software Bug Ever](http://en.wikipedia.org/wiki/Cluster_(spacecraft))
