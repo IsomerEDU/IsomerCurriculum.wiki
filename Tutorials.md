@@ -27,3 +27,8 @@ The idea of the following tutorials is simply to provide resources to additional
 
 ####Vanilla Bean JS
 [... add one now!](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Tutorials/_edit)
+
+
+***
+
+####[Feel Free to Add Categories Too](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Tutorials/_edit)
