@@ -31,9 +31,6 @@ The idea of the following tutorials is simply to provide resources to additional
 
 ***
 
-####[Feel Free to Add Categories Too](https://github.com/IsomerEDU/IsomerCurriculum/wiki/Tutorials/_edit)
-
-
 
 ####Useful Resources (But Not Exactly Tutorials)
 * [A list](https://github.com/senchalabs/connect/wiki) of ConnectJS's third-party middleware.
