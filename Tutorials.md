@@ -35,5 +35,9 @@ The idea of the following tutorials is simply to provide resources to additional
 ####Useful Resources (But Not Exactly Tutorials)
 * [A list](https://github.com/senchalabs/connect/wiki) of ConnectJS's third-party middleware.
 
-### Good Free Online Books
+
+***
+
+
+#### Good Free Online Books
 [_Eloquent Javascript_](http://eloquentjavascript.net/), by Marijn Haverbeke.
